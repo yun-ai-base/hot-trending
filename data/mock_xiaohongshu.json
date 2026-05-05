@@ -1,0 +1,258 @@
+{
+    "platform": "xiaohongshu",
+    "platformName": "小红书",
+    "items": [
+        {
+            "rank": 1,
+            "title": "黄皮显白口红合集 | 这5支谁涂谁好看",
+            "heat": "487万",
+            "heatRaw": 4870000,
+            "url": "https://www.xiaohongshu.com/search_result?keyword=黄皮显白口红合集",
+            "tag": "热",
+            "tagType": "hot",
+            "desc": "美妆护肤"
+        },
+        {
+            "rank": 2,
+            "title": "五一出游穿搭 | 拍照超出片的5套look",
+            "heat": "423万",
+            "heatRaw": 4230000,
+            "url": "https://www.xiaohongshu.com/search_result?keyword=五一出游穿搭",
+            "tag": "热",
+            "tagType": "hot",
+            "desc": "时尚穿搭"
+        },
+        {
+            "rank": 3,
+            "title": "减脂期也能吃的低卡零食推荐",
+            "heat": "398万",
+            "heatRaw": 3980000,
+            "url": "https://www.xiaohongshu.com/search_result?keyword=减脂期低卡零食",
+            "tag": "",
+            "tagType": "",
+            "desc": "美食分享"
+        },
+        {
+            "rank": 4,
+            "title": "打工人早餐5分钟搞定 | 快手食谱合集",
+            "heat": "376万",
+            "heatRaw": 3760000,
+            "url": "https://www.xiaohongshu.com/search_result?keyword=打工人快手早餐",
+            "tag": "新",
+            "tagType": "new",
+            "desc": "美食教程"
+        },
+        {
+            "rank": 5,
+            "title": "租房改造 | 花500块让出租屋焕然一新",
+            "heat": "345万",
+            "heatRaw": 3450000,
+            "url": "https://www.xiaohongshu.com/search_result?keyword=租房改造500块",
+            "tag": "",
+            "tagType": "",
+            "desc": "家居生活"
+        },
+        {
+            "rank": 6,
+            "title": "云南小众旅行地推荐 | 人少景美超出片",
+            "heat": "312万",
+            "heatRaw": 3120000,
+            "url": "https://www.xiaohongshu.com/search_result?keyword=云南小众旅行地",
+            "tag": "",
+            "tagType": "",
+            "desc": "旅行攻略"
+        },
+        {
+            "rank": 7,
+            "title": "早八人通勤妆 | 10分钟搞定精致出门",
+            "heat": "289万",
+            "heatRaw": 2890000,
+            "url": "https://www.xiaohongshu.com/search_result?keyword=早八人通勤妆",
+            "tag": "",
+            "tagType": "",
+            "desc": "美妆技巧"
+        },
+        {
+            "rank": 8,
+            "title": "夏天的第一条裙子 | 小个子显高穿搭",
+            "heat": "267万",
+            "heatRaw": 2670000,
+            "url": "https://www.xiaohongshu.com/search_result?keyword=小个子显高裙子",
+            "tag": "热",
+            "tagType": "hot",
+            "desc": "时尚穿搭"
+        },
+        {
+            "rank": 9,
+            "title": "沉浸式回家 | 下班后的治愈时刻",
+            "heat": "245万",
+            "heatRaw": 2450000,
+            "url": "https://www.xiaohongshu.com/search_result?keyword=沉浸式回家",
+            "tag": "",
+            "tagType": "",
+            "desc": "生活方式"
+        },
+        {
+            "rank": 10,
+            "title": "新手也能做的夏日美甲 | 冰透感款式",
+            "heat": "223万",
+            "heatRaw": 2230000,
+            "url": "https://www.xiaohongshu.com/search_result?keyword=夏日冰透美甲",
+            "tag": "新",
+            "tagType": "new",
+            "desc": "美甲灵感"
+        },
+        {
+            "rank": 11,
+            "title": "成都探店 | 本地人私藏的宝藏美食",
+            "heat": "198万",
+            "heatRaw": 1980000,
+            "url": "https://www.xiaohongshu.com/search_result?keyword=成都宝藏美食",
+            "tag": "",
+            "tagType": "",
+            "desc": "探店打卡"
+        },
+        {
+            "rank": 12,
+            "title": "30天自律打卡挑战 | 和我一起变更好",
+            "heat": "187万",
+            "heatRaw": 1870000,
+            "url": "https://www.xiaohongshu.com/search_result?keyword=30天自律打卡",
+            "tag": "",
+            "tagType": "",
+            "desc": "自我提升"
+        },
+        {
+            "rank": 13,
+            "title": "极简护肤 | 油皮夏季护肤流程分享",
+            "heat": "176万",
+            "heatRaw": 1760000,
+            "url": "https://www.xiaohongshu.com/search_result?keyword=油皮夏季护肤",
+            "tag": "",
+            "tagType": "",
+            "desc": "护肤心得"
+        },
+        {
+            "rank": 14,
+            "title": "书单分享 | 这5本书改变了我的思维方式",
+            "heat": "165万",
+            "heatRaw": 1650000,
+            "url": "https://www.xiaohongshu.com/search_result?keyword=改变思维方式书单",
+            "tag": "",
+            "tagType": "",
+            "desc": "读书分享"
+        },
+        {
+            "rank": 15,
+            "title": "情侣约会好去处 | 周末不宅家指南",
+            "heat": "154万",
+            "heatRaw": 1540000,
+            "url": "https://www.xiaohongshu.com/search_result?keyword=情侣约会好去处",
+            "tag": "",
+            "tagType": "",
+            "desc": "约会指南"
+        },
+        {
+            "rank": 16,
+            "title": "考研上岸经验帖 | 双非逆袭985全记录",
+            "heat": "143万",
+            "heatRaw": 1430000,
+            "url": "https://www.xiaohongshu.com/search_result?keyword=考研上岸经验",
+            "tag": "",
+            "tagType": "",
+            "desc": "学习经验"
+        },
+        {
+            "rank": 17,
+            "title": "居家健身跟练 | 帕梅拉一周计划",
+            "heat": "132万",
+            "heatRaw": 1320000,
+            "url": "https://www.xiaohongshu.com/search_result?keyword=帕梅拉一周计划",
+            "tag": "",
+            "tagType": "",
+            "desc": "运动健身"
+        },
+        {
+            "rank": 18,
+            "title": "夏日饮品DIY | 自制水果茶超简单",
+            "heat": "121万",
+            "heatRaw": 1210000,
+            "url": "https://www.xiaohongshu.com/search_result?keyword=自制水果茶",
+            "tag": "新",
+            "tagType": "new",
+            "desc": "饮品教程"
+        },
+        {
+            "rank": 19,
+            "title": "职场穿搭 | 体制内通勤一周不重样",
+            "heat": "112万",
+            "heatRaw": 1120000,
+            "url": "https://www.xiaohongshu.com/search_result?keyword=体制内通勤穿搭",
+            "tag": "",
+            "tagType": "",
+            "desc": "职场穿搭"
+        },
+        {
+            "rank": 20,
+            "title": "花艺入门 | 新手也能插出高级感花束",
+            "heat": "103万",
+            "heatRaw": 1030000,
+            "url": "https://www.xiaohongshu.com/search_result?keyword=新手花艺入门",
+            "tag": "",
+            "tagType": "",
+            "desc": "手工花艺"
+        },
+        {
+            "rank": 21,
+            "title": "存钱挑战 | 月薪5000如何一年存3万",
+            "heat": "94万",
+            "heatRaw": 940000,
+            "url": "https://www.xiaohongshu.com/search_result?keyword=存钱挑战月薪5000",
+            "tag": "",
+            "tagType": "",
+            "desc": "理财攒钱"
+        },
+        {
+            "rank": 22,
+            "title": "宠物日常 | 养猫一年的真实感受",
+            "heat": "85万",
+            "heatRaw": 850000,
+            "url": "https://www.xiaohongshu.com/search_result?keyword=养猫一年真实感受",
+            "tag": "",
+            "tagType": "",
+            "desc": "萌宠日常"
+        },
+        {
+            "rank": 23,
+            "title": "宿舍收纳神器推荐 | 小空间也能整洁",
+            "heat": "76万",
+            "heatRaw": 760000,
+            "url": "https://www.xiaohongshu.com/search_result?keyword=宿舍收纳神器",
+            "tag": "",
+            "tagType": "",
+            "desc": "收纳整理"
+        },
+        {
+            "rank": 24,
+            "title": "摄影教程 | 手机也能拍出大片感",
+            "heat": "67万",
+            "heatRaw": 670000,
+            "url": "https://www.xiaohongshu.com/search_result?keyword=手机摄影教程",
+            "tag": "",
+            "tagType": "",
+            "desc": "摄影技巧"
+        },
+        {
+            "rank": 25,
+            "title": "宿舍好物分享 | 大学生必备清单",
+            "heat": "58万",
+            "heatRaw": 580000,
+            "url": "https://www.xiaohongshu.com/search_result?keyword=大学生宿舍好物",
+            "tag": "",
+            "tagType": "",
+            "desc": "好物推荐"
+        }
+    ],
+    "updateTime": "2026-05-05T10:30:00",
+    "status": "fallback"
+}

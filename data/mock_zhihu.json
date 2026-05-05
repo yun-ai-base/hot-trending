@@ -1,0 +1,258 @@
+{
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "items": [
+        {
+            "rank": 1,
+            "title": "如何看待神舟二十号航天员成功出舱？这意味着什么？",
+            "heat": "1876万",
+            "heatRaw": 18760000,
+            "url": "https://www.zhihu.com/question/67234567",
+            "tag": "热",
+            "tagType": "hot",
+            "desc": "航天科技"
+        },
+        {
+            "rank": 2,
+            "title": "2026年应届毕业生就业形势如何？有哪些求职建议？",
+            "heat": "1654万",
+            "heatRaw": 16540000,
+            "url": "https://www.zhihu.com/question/67234568",
+            "tag": "热",
+            "tagType": "hot",
+            "desc": "职场就业"
+        },
+        {
+            "rank": 3,
+            "title": "ChatGPT5.0和之前的版本相比有哪些重大突破？",
+            "heat": "1432万",
+            "heatRaw": 14320000,
+            "url": "https://www.zhihu.com/question/67234569",
+            "tag": "",
+            "tagType": "",
+            "desc": "人工智能"
+        },
+        {
+            "rank": 4,
+            "title": "为什么现在的年轻人越来越不愿意加班了？",
+            "heat": "1298万",
+            "heatRaw": 12980000,
+            "url": "https://www.zhihu.com/question/67234570",
+            "tag": "",
+            "tagType": "",
+            "desc": "职场生活"
+        },
+        {
+            "rank": 5,
+            "title": "如何评价今年五一假期的旅游体验？",
+            "heat": "1187万",
+            "heatRaw": 11870000,
+            "url": "https://www.zhihu.com/question/67234571",
+            "tag": "",
+            "tagType": "",
+            "desc": "旅行出游"
+        },
+        {
+            "rank": 6,
+            "title": "如何看待多地取消限购政策对房地产市场的影响？",
+            "heat": "1065万",
+            "heatRaw": 10650000,
+            "url": "https://www.zhihu.com/question/67234572",
+            "tag": "",
+            "tagType": "",
+            "desc": "房产经济"
+        },
+        {
+            "rank": 7,
+            "title": "在大厂工作三年后选择创业是一种怎样的体验？",
+            "heat": "943万",
+            "heatRaw": 9430000,
+            "url": "https://www.zhihu.com/question/67234573",
+            "tag": "",
+            "tagType": "",
+            "desc": "创业经历"
+        },
+        {
+            "rank": 8,
+            "title": "如何看待AI绘画对传统插画行业的冲击？",
+            "heat": "876万",
+            "heatRaw": 8760000,
+            "url": "https://www.zhihu.com/question/67234574",
+            "tag": "",
+            "tagType": "",
+            "desc": "创意设计"
+        },
+        {
+            "rank": 9,
+            "title": "有哪些是你工作多年后才明白的职场道理？",
+            "heat": "812万",
+            "heatRaw": 8120000,
+            "url": "https://www.zhihu.com/question/67234575",
+            "tag": "",
+            "tagType": "",
+            "desc": "职场经验"
+        },
+        {
+            "rank": 10,
+            "title": "如何看待深圳暴雨导致全市停课一事？城市防涝如何改进？",
+            "heat": "756万",
+            "heatRaw": 7560000,
+            "url": "https://www.zhihu.com/question/67234576",
+            "tag": "",
+            "tagType": "",
+            "desc": "城市治理"
+        },
+        {
+            "rank": 11,
+            "title": "程序员35岁以后真的找不到工作了吗？",
+            "heat": "698万",
+            "heatRaw": 6980000,
+            "url": "https://www.zhihu.com/question/67234577",
+            "tag": "",
+            "tagType": "",
+            "desc": "程序员话题"
+        },
+        {
+            "rank": 12,
+            "title": "如何评价新版人民币的设计方案？",
+            "heat": "643万",
+            "heatRaw": 6430000,
+            "url": "https://www.zhihu.com/question/67234578",
+            "tag": "",
+            "tagType": "",
+            "desc": "设计美学"
+        },
+        {
+            "rank": 13,
+            "title": "有哪些看起来很贵但其实很便宜的好物推荐？",
+            "heat": "587万",
+            "heatRaw": 5870000,
+            "url": "https://www.zhihu.com/question/67234579",
+            "tag": "",
+            "tagType": "",
+            "desc": "生活好物"
+        },
+        {
+            "rank": 14,
+            "title": "如何看待研究生导师和学生之间的关系问题？",
+            "heat": "534万",
+            "heatRaw": 5340000,
+            "url": "https://www.zhihu.com/question/67234580",
+            "tag": "",
+            "tagType": "",
+            "desc": "学术教育"
+        },
+        {
+            "rank": 15,
+            "title": "坚持跑步一年后身体发生了哪些变化？",
+            "heat": "489万",
+            "heatRaw": 4890000,
+            "url": "https://www.zhihu.com/question/67234581",
+            "tag": "",
+            "tagType": "",
+            "desc": "运动健身"
+        },
+        {
+            "rank": 16,
+            "title": "新能源汽车和燃油车到底该怎么选？2026年购车建议",
+            "heat": "445万",
+            "heatRaw": 4450000,
+            "url": "https://www.zhihu.com/question/67234582",
+            "tag": "",
+            "tagType": "",
+            "desc": "汽车消费"
+        },
+        {
+            "rank": 17,
+            "title": "如何看待相亲中越来越看重对方学历的现象？",
+            "heat": "412万",
+            "heatRaw": 4120000,
+            "url": "https://www.zhihu.com/question/67234583",
+            "tag": "",
+            "tagType": "",
+            "desc": "情感婚恋"
+        },
+        {
+            "rank": 18,
+            "title": "有哪些适合一个人独居时提升幸福感的方法？",
+            "heat": "378万",
+            "heatRaw": 3780000,
+            "url": "https://www.zhihu.com/question/67234584",
+            "tag": "",
+            "tagType": "",
+            "desc": "独居生活"
+        },
+        {
+            "rank": 19,
+            "title": "读博期间最大的收获和遗憾分别是什么？",
+            "heat": "345万",
+            "heatRaw": 3450000,
+            "url": "https://www.zhihu.com/question/67234585",
+            "tag": "",
+            "tagType": "",
+            "desc": "读博经历"
+        },
+        {
+            "rank": 20,
+            "title": "如何评价鸿蒙6.0的生态系统建设？",
+            "heat": "312万",
+            "heatRaw": 3120000,
+            "url": "https://www.zhihu.com/question/67234586",
+            "tag": "",
+            "tagType": "",
+            "desc": "科技产品"
+        },
+        {
+            "rank": 21,
+            "title": "有哪些你后悔没有早点知道的理财知识？",
+            "heat": "278万",
+            "heatRaw": 2780000,
+            "url": "https://www.zhihu.com/question/67234587",
+            "tag": "",
+            "tagType": "",
+            "desc": "理财投资"
+        },
+        {
+            "rank": 22,
+            "title": "如何看待预制菜进校园的争议？",
+            "heat": "245万",
+            "heatRaw": 2450000,
+            "url": "https://www.zhihu.com/question/67234588",
+            "tag": "",
+            "tagType": "",
+            "desc": "食品安全"
+        },
+        {
+            "rank": 23,
+            "title": "体制内工作真的比体制外更好吗？",
+            "heat": "213万",
+            "heatRaw": 2130000,
+            "url": "https://www.zhihu.com/question/67234589",
+            "tag": "",
+            "tagType": "",
+            "desc": "职业选择"
+        },
+        {
+            "rank": 24,
+            "title": "有哪些让你觉得相见恨晚的效率工具？",
+            "heat": "178万",
+            "heatRaw": 1780000,
+            "url": "https://www.zhihu.com/question/67234590",
+            "tag": "",
+            "tagType": "",
+            "desc": "效率工具"
+        },
+        {
+            "rank": 25,
+            "title": "如何看待年轻人开始流行搭子社交这一现象？",
+            "heat": "156万",
+            "heatRaw": 1560000,
+            "url": "https://www.zhihu.com/question/67234591",
+            "tag": "",
+            "tagType": "",
+            "desc": "社交趋势"
+        }
+    ],
+    "updateTime": "2026-05-05T10:30:00",
+    "status": "fallback"
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>热搜聚合 — 微博 · 知乎 · 小红书 · B站</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <main class="main-content">
+        <header class="topbar" id="topbar">
+            <div class="topbar-left">
+                <h1 class="page-title">实时热搜</h1>
+                <div class="platform-pills" id="platformPills"></div>
+            </div>
+            <div class="topbar-right">
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="搜索话题...">
+                </div>
+                <span class="countdown" id="countdown"></span>
+                <button class="refresh-btn" id="refreshBtn" title="刷新">↻</button>
+            </div>
+        </header>
+
+        <div class="content-area">
+            <section class="summary-row" id="summaryRow"></section>
+
+            <div class="list-header">
+                <span class="list-title" id="listTitle">全部热搜</span>
+                <span class="list-count" id="listCount"></span>
+            </div>
+
+            <section class="hot-section" id="hotSection">
+                <div class="loading" id="loadingIndicator">
+                    <div class="loading-spinner"></div>
+                    <span class="loading-text">加载中</span>
+                </div>
+                <div class="hot-list" id="hotList"></div>
+            </section>
+
+            <footer class="content-footer">
+                <span>更新于 <span id="updateTime">--:--:--</span></span>
+                <span class="source-note">微博 / B站 API · 知乎 / 小红书 via tophub · 5分钟刷新</span>
+            </footer>
+        </div>
+    </main>
+
+    <script src="js/config.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/render.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

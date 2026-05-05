@@ -1,0 +1,258 @@
+{
+    "platform": "weibo",
+    "platformName": "微博",
+    "items": [
+        {
+            "rank": 1,
+            "title": "神舟二十号航天员顺利出舱",
+            "heat": "5023万",
+            "heatRaw": 50230000,
+            "url": "https://s.weibo.com/weibo?q=%23神舟二十号航天员顺利出舱%23",
+            "tag": "爆",
+            "tagType": "boil",
+            "desc": "时事热点"
+        },
+        {
+            "rank": 2,
+            "title": "五一假期全国出游人次突破3亿",
+            "heat": "4812万",
+            "heatRaw": 48120000,
+            "url": "https://s.weibo.com/weibo?q=%23五一假期全国出游人次突破3亿%23",
+            "tag": "爆",
+            "tagType": "boil",
+            "desc": "社会热点"
+        },
+        {
+            "rank": 3,
+            "title": "某顶流官宣恋情",
+            "heat": "4567万",
+            "heatRaw": 45670000,
+            "url": "https://s.weibo.com/weibo?q=%23某顶流官宣恋情%23",
+            "tag": "热",
+            "tagType": "hot",
+            "desc": "娱乐八卦"
+        },
+        {
+            "rank": 4,
+            "title": "深圳暴雨红色预警全市停课",
+            "heat": "4231万",
+            "heatRaw": 42310000,
+            "url": "https://s.weibo.com/weibo?q=%23深圳暴雨红色预警全市停课%23",
+            "tag": "热",
+            "tagType": "hot",
+            "desc": "社会热点"
+        },
+        {
+            "rank": 5,
+            "title": "苹果WWDC2026确认发布日期",
+            "heat": "3876万",
+            "heatRaw": 38760000,
+            "url": "https://s.weibo.com/weibo?q=%23苹果WWDC2026确认发布日期%23",
+            "tag": "热",
+            "tagType": "hot",
+            "desc": "科技资讯"
+        },
+        {
+            "rank": 6,
+            "title": "国乒包揽世乒赛五金",
+            "heat": "3542万",
+            "heatRaw": 35420000,
+            "url": "https://s.weibo.com/weibo?q=%23国乒包揽世乒赛五金%23",
+            "tag": "新",
+            "tagType": "new",
+            "desc": "体育赛事"
+        },
+        {
+            "rank": 7,
+            "title": "高考倒计时33天",
+            "heat": "3210万",
+            "heatRaw": 32100000,
+            "url": "https://s.weibo.com/weibo?q=%23高考倒计时33天%23",
+            "tag": "",
+            "tagType": "",
+            "desc": "教育考试"
+        },
+        {
+            "rank": 8,
+            "title": "新版人民币即将发行",
+            "heat": "2987万",
+            "heatRaw": 29870000,
+            "url": "https://s.weibo.com/weibo?q=%23新版人民币即将发行%23",
+            "tag": "荐",
+            "tagType": "recommend",
+            "desc": "时事热点"
+        },
+        {
+            "rank": 9,
+            "title": "某知名导演新片定档暑期",
+            "heat": "2765万",
+            "heatRaw": 27650000,
+            "url": "https://s.weibo.com/weibo?q=%23某知名导演新片定档暑期%23",
+            "tag": "",
+            "tagType": "",
+            "desc": "娱乐八卦"
+        },
+        {
+            "rank": 10,
+            "title": "ChatGPT5.0发布引发热议",
+            "heat": "2543万",
+            "heatRaw": 25430000,
+            "url": "https://s.weibo.com/weibo?q=%23ChatGPT5.0发布引发热议%23",
+            "tag": "新",
+            "tagType": "new",
+            "desc": "科技资讯"
+        },
+        {
+            "rank": 11,
+            "title": "油价年内第五次下调",
+            "heat": "2321万",
+            "heatRaw": 23210000,
+            "url": "https://s.weibo.com/weibo?q=%23油价年内第五次下调%23",
+            "tag": "",
+            "tagType": "",
+            "desc": "财经热点"
+        },
+        {
+            "rank": 12,
+            "title": "某女明星红毯造型惊艳全场",
+            "heat": "2198万",
+            "heatRaw": 21980000,
+            "url": "https://s.weibo.com/weibo?q=%23某女明星红毯造型惊艳全场%23",
+            "tag": "",
+            "tagType": "",
+            "desc": "娱乐八卦"
+        },
+        {
+            "rank": 13,
+            "title": "北京地铁新线路开通",
+            "heat": "2045万",
+            "heatRaw": 20450000,
+            "url": "https://s.weibo.com/weibo?q=%23北京地铁新线路开通%23",
+            "tag": "",
+            "tagType": "",
+            "desc": "社会热点"
+        },
+        {
+            "rank": 14,
+            "title": "多地发布公积金新政",
+            "heat": "1876万",
+            "heatRaw": 18760000,
+            "url": "https://s.weibo.com/weibo?q=%23多地发布公积金新政%23",
+            "tag": "荐",
+            "tagType": "recommend",
+            "desc": "政策民生"
+        },
+        {
+            "rank": 15,
+            "title": "CBA总决赛激战正酣",
+            "heat": "1723万",
+            "heatRaw": 17230000,
+            "url": "https://s.weibo.com/weibo?q=%23CBA总决赛激战正酣%23",
+            "tag": "",
+            "tagType": "",
+            "desc": "体育赛事"
+        },
+        {
+            "rank": 16,
+            "title": "年轻人开始流行搭子社交",
+            "heat": "1567万",
+            "heatRaw": 15670000,
+            "url": "https://s.weibo.com/weibo?q=%23年轻人开始流行搭子社交%23",
+            "tag": "",
+            "tagType": "",
+            "desc": "社会热点"
+        },
+        {
+            "rank": 17,
+            "title": "特斯拉新款Model Y亮相",
+            "heat": "1432万",
+            "heatRaw": 14320000,
+            "url": "https://s.weibo.com/weibo?q=%23特斯拉新款Model Y亮相%23",
+            "tag": "",
+            "tagType": "",
+            "desc": "科技资讯"
+        },
+        {
+            "rank": 18,
+            "title": "某选秀节目导师阵容公布",
+            "heat": "1298万",
+            "heatRaw": 12980000,
+            "url": "https://s.weibo.com/weibo?q=%23某选秀节目导师阵容公布%23",
+            "tag": "新",
+            "tagType": "new",
+            "desc": "娱乐八卦"
+        },
+        {
+            "rank": 19,
+            "title": "考研调剂系统即将关闭",
+            "heat": "1187万",
+            "heatRaw": 11870000,
+            "url": "https://s.weibo.com/weibo?q=%23考研调剂系统即将关闭%23",
+            "tag": "",
+            "tagType": "",
+            "desc": "教育考试"
+        },
+        {
+            "rank": 20,
+            "title": "全国多地气温突破35度",
+            "heat": "1065万",
+            "heatRaw": 10650000,
+            "url": "https://s.weibo.com/weibo?q=%23全国多地气温突破35度%23",
+            "tag": "",
+            "tagType": "",
+            "desc": "天气民生"
+        },
+        {
+            "rank": 21,
+            "title": "某网红餐厅被曝食品安全问题",
+            "heat": "987万",
+            "heatRaw": 9870000,
+            "url": "https://s.weibo.com/weibo?q=%23某网红餐厅被曝食品安全问题%23",
+            "tag": "",
+            "tagType": "",
+            "desc": "社会热点"
+        },
+        {
+            "rank": 22,
+            "title": "华为鸿蒙6.0正式发布",
+            "heat": "876万",
+            "heatRaw": 8760000,
+            "url": "https://s.weibo.com/weibo?q=%23华为鸿蒙6.0正式发布%23",
+            "tag": "",
+            "tagType": "",
+            "desc": "科技资讯"
+        },
+        {
+            "rank": 23,
+            "title": "某经典IP宣布影视化",
+            "heat": "743万",
+            "heatRaw": 7430000,
+            "url": "https://s.weibo.com/weibo?q=%23某经典IP宣布影视化%23",
+            "tag": "",
+            "tagType": "",
+            "desc": "娱乐八卦"
+        },
+        {
+            "rank": 24,
+            "title": "中超联赛精彩进球集锦",
+            "heat": "621万",
+            "heatRaw": 6210000,
+            "url": "https://s.weibo.com/weibo?q=%23中超联赛精彩进球集锦%23",
+            "tag": "",
+            "tagType": "",
+            "desc": "体育赛事"
+        },
+        {
+            "rank": 25,
+            "title": "打工人周末充电指南",
+            "heat": "534万",
+            "heatRaw": 5340000,
+            "url": "https://s.weibo.com/weibo?q=%23打工人周末充电指南%23",
+            "tag": "",
+            "tagType": "",
+            "desc": "生活方式"
+        }
+    ],
+    "updateTime": "2026-05-05T10:30:00",
+    "status": "fallback"
+}
